@@ -1,0 +1,3 @@
+/home/huesos/os_lab_2/build/CMakeFiles/SecondOsLab.dir
+/home/huesos/os_lab_2/build/CMakeFiles/edit_cache.dir
+/home/huesos/os_lab_2/build/CMakeFiles/rebuild_cache.dir
